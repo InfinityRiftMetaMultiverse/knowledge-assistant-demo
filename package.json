@@ -1,0 +1,13 @@
+{
+  "name": "knowledge-assistant-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure internal knowledge assistant",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
