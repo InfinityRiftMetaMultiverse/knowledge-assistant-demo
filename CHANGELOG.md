@@ -1,5 +1,9 @@
 # Release history
 
+## 1.2.0 · December 17, 2026
+
+Added an interactive comparison for Q-504 and a regression check for both settings.
+
 ## 1.1.0 · December 17, 2026
 
 Added the access by role view, immediate decisions, reset control, documentation and range tests.
